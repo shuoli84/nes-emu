@@ -1,0 +1,9 @@
+/target/
+.DS_Store
+*.nes
+*.gba
+*.wad
+*.WAD
+*.zip
+*.sav
+*.wasm

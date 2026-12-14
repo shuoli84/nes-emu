@@ -1,0 +1,8 @@
+[package]
+name = "nes-emu"
+version = "0.1.0"
+edition = "2024"
+license = "MIT"
+description = "NES and Famicom emulator core for Rust and WebAssembly"
+repository = "https://github.com/shuoli84/nes-emu"
+categories = ["emulators", "wasm"]
